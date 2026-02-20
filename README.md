@@ -52,3 +52,4 @@ tar -tzf attendance_tracker_{suffix}_archive.tar.gz | head
 
 
 ## Video Link
+https://drive.google.com/file/d/1W-SvrgEzTu9cXmGbWBmvelexb5qYMfOf/view?usp=sharing
